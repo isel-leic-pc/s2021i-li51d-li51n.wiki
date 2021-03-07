@@ -16,6 +16,3 @@
 
 - 9:30 - 10:15: Disponível. Editar com número de aluno.
 - 10:15 - 11:00: Disponível. Editar com número de aluno.
-- 11:00 - 11:45: Disponível. Editar com número de aluno.
-- 11:45 - 12:30: Disponível. Editar com número de aluno.
- 
