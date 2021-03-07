@@ -13,5 +13,5 @@
 
 ## Quinta-feira, dia 11 de março
 
-- 9:30 - 10:15: Disponível. Editar com número de aluno.
+- 9:30 - 10:15: 43538
 - 10:15 - 11:00: Disponível. Editar com número de aluno.
