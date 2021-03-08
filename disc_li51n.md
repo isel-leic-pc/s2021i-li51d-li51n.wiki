@@ -10,4 +10,4 @@
 
 - 18:30 - 19:15: 43524
 - 19:15 - 20:00: Disponível. Editar com número de aluno.
-- 20:00 - 20:45: Disponível. Editar com número de aluno.
+- 20:00 - 20:45: 24471
